@@ -1,3 +1,13 @@
+## [2.0.49](https://github.com/DanySK/unibo-oop-gradle-plugin/compare/2.0.48...2.0.49) (2026-12-03)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin:kotlin-gradle-plugin to v2.5.0 ([#841](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/841)) ([824fb25](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/824fb2584258a9a3f25a1d492e3054d495596e2d))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#839](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/839)) ([ac15f17](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/ac15f179c8fe837d6de51b92e9126c3098c64698))
+
 ## [2.0.48](https://github.com/DanySK/unibo-oop-gradle-plugin/compare/2.0.47...2.0.48) (2026-11-28)
 
 ### Dependency updates
