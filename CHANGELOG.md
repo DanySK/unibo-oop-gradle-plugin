@@ -1,3 +1,18 @@
+## [2.0.50](https://github.com/DanySK/unibo-oop-gradle-plugin/compare/2.0.49...2.0.50) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.classgraph:classgraph to v6.0.3 ([#844](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/844)) ([9e93c58](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/9e93c580936f3c7034a3264ccdaf671b0340fe29))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#845](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/845)) ([f23659c](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/f23659c049fca359eaad3f9afc18f944ca8a1cac))
+* **deps:** update node.js to 26.14 ([#843](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/843)) ([1cbe5e3](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/1cbe5e33af937c19a7f2756920768bc77f74a653))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#846](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/846)) ([c8f5609](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/c8f5609ed4d617243d25f225782c28cb0ebf1e50))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#840](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/840)) ([4bc26af](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/4bc26af286ecd0121c556024d6e00a1b929f2bc9))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#848](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/848)) ([7d9befa](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/7d9befa343b43411159869a4dc2afa1f58834e66))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#847](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/847)) ([c28da5a](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/c28da5afb4e94c68157b5561813caf111873d084))
+
 ## [2.0.49](https://github.com/DanySK/unibo-oop-gradle-plugin/compare/2.0.48...2.0.49) (2026-12-03)
 
 ### Dependency updates
