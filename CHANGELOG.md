@@ -1,3 +1,11 @@
+## [2.0.51](https://github.com/DanySK/unibo-oop-gradle-plugin/compare/2.0.50...2.0.51) (2026-12-11)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#850](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/850)) ([8e823ff](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/8e823ff22b6af2648ba4478ec43bf96130d21dc2))
+* **deps:** update node.js to 26.15 ([#849](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/849)) ([9bdc5ca](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/9bdc5ca085e98807d04ade89ff75c19dfca10bbf))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#851](https://github.com/DanySK/unibo-oop-gradle-plugin/issues/851)) ([800503f](https://github.com/DanySK/unibo-oop-gradle-plugin/commit/800503fff245062fca5ebb5bd615c00fdb0c52b7))
+
 ## [2.0.50](https://github.com/DanySK/unibo-oop-gradle-plugin/compare/2.0.49...2.0.50) (2026-12-09)
 
 ### Dependency updates
